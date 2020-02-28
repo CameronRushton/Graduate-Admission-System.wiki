@@ -1,0 +1,1 @@
+Welcome to the Graduate-Admission-System wiki!
