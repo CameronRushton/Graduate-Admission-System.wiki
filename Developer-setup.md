@@ -1,0 +1,1 @@
+This project requires Maven, JDK 1.8+ and the Lombok plugin for your IDE to start development.
