@@ -48,7 +48,7 @@ GET /role/
 |-----------------|:----------------------------------------:|
 | Request Body    |                   N/A                    |
 | Response Header |                  200 OK                  |
-| Response Body   |        ``` { roles: [String] } ```       |
+| Response Body   |             ``` [String] ```             |
 | Description     |  Gets all roles as an array of strings   |
 
 GET /role/?name={name}  
@@ -57,7 +57,7 @@ GET /role/?name={name}
 |-----------------|:----------------------------------------:|
 | Request Body    |                   N/A                    |
 | Response Header |          200 OK or 404 NOT_FOUND         |
-| Response Body   |        ``` { roles: [String] } ```       |
+| Response Body   |            ``` [String] ```              |
 | Description     |       Gets all roles by role name        |
 
 POST /role/create  
@@ -67,7 +67,7 @@ POST /role/remove?name={name}   **TODO**
 
 | Key             |                  Value                   |
 |-----------------|:----------------------------------------:|
-| Request Body    |            `{ privilege: { operation: "create/read/update/delete", target: "application/interest/...", owner: "" }}`                    |
+| Request Body    | `{ operation: "create/read/update/delete", target: "application/interest/...", owner: ""}` |
 | Response Header |          200 OK or 404 NOT_FOUND         |
 | Response Body   |               ``` N/A ```                |
 | Description     |        Deletes a role's privilege        |
