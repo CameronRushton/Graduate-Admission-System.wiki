@@ -36,13 +36,6 @@ The most useful aurelia page: https://aurelia.io/docs/binding/basics
 aurelia.io has lots more info than just those routes
 An example project: https://github.com/CameronRushton/anime-anthology
 
-When you're done the front end change:
-cd src/main/javascript/
-`node deploy` (this runs deploy.js which copies the compiled files to our spring app)
+If you run `mvn package`, only the back end will be packaged. Your api is at localhost:8080, but you will not see your front end. Use postman or something similar to test your endpoints live. Travis will hook up the front end and back end in production and staging, so that it's one app. You can do this on your own in a dev environment, but this is an easy way to upload mass compiled files unnecessarily.
 
-Now you can `maven package` as normal and run all your stuff.
-Try running the spring app in the IDE or via the .war. Go to localhost:8080 (or whatever port the spring app is set up on) and see the front end.
-Make sure aurelia knows where your app is in a local installation. You'll know the front end and back end aren't talking if there's Http errors in your dev tools console.
-You can change the address that aurelia talks to in the correct .js file under src/main/javascript/aurelia_project/environments.
-dev.js environment should be talking to localhost (though if you really want to, you can make it point anywhere... even production).
-prod.js should never change.
+Make sure aurelia knows where your app is in a local installation (ensure environment.js points to localhost:8080). You'll know the front end and back end aren't talking if there's Http errors in your dev tools console.
